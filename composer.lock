@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d4972b6abc15fb345ab251ecde99ff44",
+    "content-hash": "dea528f49c277b39d9ea988f470bbf09",
     "packages": [
         {
             "name": "psr/container",
@@ -9644,16 +9644,16 @@
         },
         {
             "name": "webware/webware-tools",
-            "version": "1.1.8",
+            "version": "2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webinertia/webware-tools.git",
-                "reference": "a48a06227d27cf3336d351325d7a5f2245259985"
+                "reference": "89f1b43082a889592406fd0f4b8dc9021b274c37"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/a48a06227d27cf3336d351325d7a5f2245259985",
-                "reference": "a48a06227d27cf3336d351325d7a5f2245259985",
+                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/89f1b43082a889592406fd0f4b8dc9021b274c37",
+                "reference": "89f1b43082a889592406fd0f4b8dc9021b274c37",
                 "shasum": ""
             },
             "require": {
@@ -9682,10 +9682,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webinertia/webware-tools/issues",
-                "source": "https://github.com/webinertia/webware-tools/tree/1.1.8"
+                "source": "https://github.com/webinertia/webware-tools/tree/2.1.2"
             },
-            "time": "2026-12-06T02:48:26+00:00",
-            "published-time": "2026-12-06T02:48:42+00:00"
+            "time": "2026-12-13T07:59:28+00:00",
+            "published-time": "2026-12-13T07:59:45+00:00"
         }
     ],
     "aliases": [],
